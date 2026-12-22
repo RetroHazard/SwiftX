@@ -1,6 +1,6 @@
 cask "swiftx" do
-  version "2026.8.3"
-  sha256 "c3e30cbbf5f31335d34e165115c6276a77af594ed919cf4b09e19295cdf63ad7"
+  version "2026.12.1"
+  sha256 "43078a0a274600df205b7caa3411059227c2cc6d64cd96fca953b13e37f9c7dc"
 
   url "https://github.com/RetroHazard/SwiftX/releases/download/v#{version}/SwiftX-#{version}.dmg"
   name "SwiftX"

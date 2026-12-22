@@ -16,7 +16,7 @@ export type Release = {
   brewCommand: string;
 };
 
-const version = "2026.8.3";
+const version = "2026.12.1";
 
 export const release: Release = {
   version,
