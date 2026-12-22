@@ -1,0 +1,1302 @@
+/* SwiftX - 简体中文 (zh-Hans) 翻译。
+   机器初翻 + 人工校对前的版本，欢迎母语者修正。
+   由 Claude 生成，需运行 Scripts/check-localizations.sh 验证。 */
+
+/* Common - shared buttons and labels */
+"common.ok" = "好";
+"common.cancel" = "取消";
+"common.save" = "存储";
+"common.close" = "关闭";
+"common.delete" = "删除";
+"common.remove" = "移除";
+"common.add" = "添加";
+"common.edit" = "编辑";
+"common.done" = "完成";
+"common.open" = "打开";
+"common.copy" = "拷贝";
+"common.reset" = "重置";
+"common.choose" = "选择…";
+"common.browse" = "浏览…";
+"common.none" = "无";
+"common.none_chosen" = "未选择";
+"common.name" = "名称";
+"common.enabled" = "已启用";
+"common.continue" = "继续";
+"common.quit" = "退出";
+"common.show_in_finder" = "在访达中显示";
+
+/* Status-bar menu (AppDelegate) */
+"menu.capture_region" = "截取区域";
+"menu.capture_full_screen" = "截取全屏";
+"menu.capture_active_window" = "截取当前窗口";
+"menu.capture_screen" = "截取屏幕…";
+"menu.capture_window" = "截取窗口…";
+"menu.capture_last_region" = "截取上次区域";
+"menu.scrolling_capture" = "滚动截屏…";
+"menu.auto_capture" = "自动截图…";
+"menu.screenshot_delay" = "截屏延迟";
+"menu.recording" = "录制";
+"menu.record_screen_region" = "录制屏幕（区域）…";
+"menu.record_gif_region" = "录制 GIF（区域）…";
+"menu.stop_recording" = "停止录制";
+"menu.pause_recording" = "暂停录制";
+"menu.resume_recording" = "继续录制";
+"menu.abort_recording" = "放弃录制";
+"menu.upload" = "上传";
+"menu.tools" = "工具";
+"menu.recent" = "最近";
+"menu.main_window" = "主窗口…";
+"menu.show_log" = "显示日志…";
+"menu.check_for_updates" = "检查更新…";
+"menu.settings" = "设置…";
+"menu.quit" = "退出 SwiftX";
+"menu.upload_file" = "上传文件…";
+"menu.upload_folder" = "上传文件夹…";
+"menu.upload_clipboard" = "从剪贴板上传";
+"menu.upload_text" = "上传文本…";
+"menu.upload_url" = "上传 URL…";
+"menu.shorten_url" = "缩短 URL…";
+"menu.drop_window" = "拖放窗口";
+"menu.stop_all_uploads" = "停止所有上传";
+"menu.disable_uploads" = "禁用上传";
+"menu.recent_disabled" = "已在设置中禁用";
+"menu.recent_empty" = "暂无最近任务";
+"menu.recent_copy_tooltip" = "拷贝 %@";
+"menu.delay_off" = "关闭";
+"menu.delay_second" = "%d 秒";
+"menu.delay_seconds" = "%d 秒";
+"menu.no_capturable_windows" = "没有可截取的窗口";
+
+/* Tools menu */
+"tools.color_picker" = "取色器…";
+"tools.screen_color_picker" = "屏幕取色";
+"tools.ruler" = "标尺";
+"tools.pin_image_file" = "将图片文件钉在屏幕上…";
+"tools.image_viewer" = "图片查看器…";
+"tools.image_combiner" = "图片拼接…";
+"tools.image_splitter" = "图片切割…";
+"tools.image_thumbnailer" = "图片缩略图…";
+"tools.image_effects" = "图片效果…";
+"tools.image_beautifier" = "图片美化…";
+"tools.background_remover" = "抠图…";
+"tools.image_comparer" = "图片对比…";
+"tools.video_converter" = "视频转换…";
+"tools.video_thumbnailer" = "视频缩略图…";
+"tools.ai_image_analysis" = "AI 图片分析…";
+"tools.ocr" = "文字识别 (OCR)…";
+"tools.qr_code" = "二维码…";
+"tools.hash_checker" = "哈希校验…";
+"tools.image_metadata" = "图片元数据…";
+"tools.index_folder" = "文件夹索引…";
+"tools.clipboard_viewer" = "剪贴板查看器…";
+"tools.inspect_window" = "窗口检查…";
+"tools.monitor_test" = "显示器测试";
+
+/* Window titles */
+"window.main" = "SwiftX";
+"window.settings" = "SwiftX 设置";
+
+/* Notifications */
+"notification.name_parser.title" = "文件名解析";
+"notification.action.copy_url" = "拷贝 URL";
+"notification.action.open" = "打开";
+"notification.action.show_in_finder" = "在访达中显示";
+"notification.action.annotate" = "标注";
+"notification.action.delete" = "删除";
+"notification.action.install_update" = "安装更新";
+"notification.action.view_release" = "查看发布说明";
+"notification.action.skip_version" = "跳过此版本";
+"notification.action.relaunch" = "重新启动";
+
+/* Accessibility */
+"accessibility.recording" = "SwiftX 正在录制";
+
+/* Quick task presets (stored names stay English in the user's config;
+   these translate the built-in defaults at display time only) */
+"quicktask.save_upload_copy_url" = "存储、上传、拷贝 URL";
+"quicktask.save_copy_image" = "存储、拷贝图片";
+"quicktask.save_copy_image_file" = "存储、拷贝图片文件";
+"quicktask.annotate_save_upload_copy_url" = "标注、存储、上传、拷贝 URL";
+"quicktask.upload_copy_url" = "上传、拷贝 URL";
+"quicktask.save" = "存储";
+"quicktask.copy_image" = "拷贝图片";
+"quicktask.annotate" = "标注";
+
+/* Share extension */
+"share.title" = "用 SwiftX 上传";
+"share.collecting" = "收集中…";
+"share.upload" = "上传";
+"share.nothing_to_upload" = "这里没有 SwiftX 可以上传的内容。";
+"share.and_more" = "以及另外 %d 项…";
+"share.error.unreachable" = "无法打开 SwiftX，请检查 SwiftX.app 是否仍已安装。";
+
+/* Settings > General - language picker */
+"settings.general.section.language" = "语言";
+"settings.general.language.picker" = "应用语言";
+"settings.general.language.system_default" = "跟随系统";
+"settings.general.language.restart_title" = "重新启动以应用语言";
+"settings.general.language.restart_body" = "SwiftX 需要重新启动才能应用新语言。";
+"settings.general.language.relaunch_now" = "立即重新启动";
+"settings.general.language.later" = "稍后";
+
+/* ActionsSettingsView.swift */
+"settings.actions.help" = "在“截取”中启用“执行操作”后，程序会按顺序对保存的文件运行。占位符：$input、$output（%input/%output 会自动加引号）。";
+"settings.actions.program_path" = "程序路径 (/usr/local/bin/…)";
+"settings.actions.arguments" = "参数（留空 = 文件路径）";
+"settings.actions.output_extension" = "输出扩展名（任务将继续处理输出文件）";
+"settings.actions.only_for_extensions" = "仅限这些扩展名（如 png、jpg，留空 = 全部）";
+"settings.actions.move_input_to_trash" = "转换成功后将输入文件移到废纸篓";
+"settings.actions.unnamed_action" = "（未命名操作）";
+"settings.actions.add_action" = "添加操作";
+
+/* HotkeysSettingsView.swift */
+"settings.hotkeys.section.behavior" = "快捷键行为";
+"settings.hotkeys.disable_on_fullscreen" = "全屏应用运行时禁用快捷键";
+"settings.hotkeys.repeat_limit" = "忽略此时间内的重复快捷键（毫秒，0 = 关闭）";
+"settings.hotkeys.add_hotkey" = "添加快捷键";
+"settings.hotkeys.recording_hint" = "请按下新的快捷键（至少包含一个修饰键），或按 Esc 取消。";
+"settings.hotkeys.press_keys" = "按下按键…";
+"settings.hotkeys.record" = "录入";
+
+/* HotkeysSettingsView.swift — HotkeyType labels (keys keep the rawValue's PascalCase; documented exception). Values are exactly what the previous camelCase-splitting derivation produced. */
+"hotkey.None" = "无";
+"hotkey.FileUpload" = "上传文件";
+"hotkey.FolderUpload" = "上传文件夹";
+"hotkey.ClipboardUpload" = "上传剪贴板";
+"hotkey.ClipboardUploadWithContentViewer" = "上传剪贴板（带内容查看器）";
+"hotkey.UploadText" = "上传文本";
+"hotkey.UploadURL" = "上传 URL";
+"hotkey.DragDropUpload" = "拖放上传";
+"hotkey.ShortenURL" = "缩短 URL";
+"hotkey.StopUploads" = "停止上传";
+"hotkey.PrintScreen" = "截取屏幕";
+"hotkey.ActiveWindow" = "当前窗口";
+"hotkey.CustomWindow" = "自定义窗口";
+"hotkey.ActiveMonitor" = "当前显示器";
+"hotkey.RectangleRegion" = "矩形区域";
+"hotkey.RectangleLight" = "矩形区域（浅色）";
+"hotkey.RectangleTransparent" = "矩形区域（透明）";
+"hotkey.CustomRegion" = "自定义区域";
+"hotkey.LastRegion" = "上次区域";
+"hotkey.ScrollingCapture" = "滚动截屏";
+"hotkey.AutoCapture" = "自动截图";
+"hotkey.StartAutoCapture" = "开始自动截图";
+"hotkey.StopAutoCapture" = "停止自动截图";
+"hotkey.ScreenRecorder" = "屏幕录制";
+"hotkey.ScreenRecorderActiveWindow" = "屏幕录制（当前窗口）";
+"hotkey.ScreenRecorderCustomRegion" = "屏幕录制（自定义区域）";
+"hotkey.StartScreenRecorder" = "开始屏幕录制";
+"hotkey.ScreenRecorderGIF" = "录制 GIF";
+"hotkey.ScreenRecorderGIFActiveWindow" = "录制 GIF（当前窗口）";
+"hotkey.ScreenRecorderGIFCustomRegion" = "录制 GIF（自定义区域）";
+"hotkey.StartScreenRecorderGIF" = "开始录制 GIF";
+"hotkey.StopScreenRecording" = "停止录制";
+"hotkey.PauseScreenRecording" = "暂停录制";
+"hotkey.AbortScreenRecording" = "放弃录制";
+"hotkey.ColorPicker" = "取色器";
+"hotkey.ScreenColorPicker" = "屏幕取色";
+"hotkey.Ruler" = "标尺";
+"hotkey.PinToScreen" = "钉在屏幕上";
+"hotkey.PinToScreenFromScreen" = "从屏幕钉在屏幕上";
+"hotkey.PinToScreenFromClipboard" = "从剪贴板钉在屏幕上";
+"hotkey.PinToScreenFromFile" = "从文件钉在屏幕上";
+"hotkey.PinToScreenCloseAll" = "关闭所有钉图";
+"hotkey.ImageEditor" = "图片编辑器";
+"hotkey.ImageBeautifier" = "图片美化";
+"hotkey.ImageEffects" = "图片效果";
+"hotkey.ImageViewer" = "图片查看器";
+"hotkey.BackgroundRemover" = "抠图";
+"hotkey.ImageComparer" = "图片对比";
+"hotkey.ImageCombiner" = "图片拼接";
+"hotkey.ImageSplitter" = "图片切割";
+"hotkey.ImageThumbnailer" = "图片缩略图";
+"hotkey.VideoConverter" = "视频转换";
+"hotkey.VideoThumbnailer" = "视频缩略图";
+"hotkey.AnalyzeImage" = "分析图片";
+"hotkey.OCR" = "文字识别";
+"hotkey.QRCode" = "二维码";
+"hotkey.QRCodeDecodeFromScreen" = "从屏幕解码二维码";
+"hotkey.QRCodeScanRegion" = "扫描区域二维码";
+"hotkey.HashCheck" = "哈希校验";
+"hotkey.Metadata" = "元数据";
+"hotkey.StripMetadata" = "清除元数据";
+"hotkey.IndexFolder" = "文件夹索引";
+"hotkey.ClipboardViewer" = "剪贴板查看器";
+"hotkey.InspectWindow" = "窗口检查";
+"hotkey.MonitorTest" = "显示器测试";
+"hotkey.DisableHotkeys" = "禁用快捷键";
+"hotkey.OpenMainWindow" = "打开主窗口";
+"hotkey.OpenScreenshotsFolder" = "打开截图文件夹";
+"hotkey.OpenHistory" = "打开历史记录";
+"hotkey.OpenImageHistory" = "打开图片历史记录";
+"hotkey.ToggleActionsToolbar" = "切换操作工具栏";
+"hotkey.ToggleTrayMenu" = "切换菜单栏菜单";
+"hotkey.ExitShareX" = "退出 SwiftX";
+
+/* WatchFolders.swift */
+"settings.watchfolders.enable" = "监视文件夹并上传新文件";
+"settings.watchfolders.filter" = "文件名过滤（如 *.png，留空 = 全部）：";
+"settings.watchfolders.include_subdirectories" = "包含子文件夹";
+"settings.watchfolders.move_to_screenshots" = "上传前将文件移到截图文件夹";
+"settings.watchfolders.add_folder" = "添加文件夹…";
+
+/* CustomUploaderEditorView.swift */
+"settings.customuploader.empty_hint" = "还没有自定义上传器。可以新建一个，或导入社区提供的 .sxcu 文件。";
+"settings.customuploader.uploader" = "上传器";
+"settings.customuploader.active_suffix" = "  （使用中）";
+"settings.customuploader.new" = "新建";
+"settings.customuploader.duplicate" = "复制";
+"settings.customuploader.delete" = "删除…";
+"settings.customuploader.import" = "导入…";
+"settings.customuploader.export" = "导出…";
+"settings.customuploader.set_active" = "设为使用中";
+"settings.customuploader.confirm_delete" = "删除 %@？";
+"settings.customuploader.request" = "请求";
+"settings.customuploader.method" = "方法";
+"settings.customuploader.request_url" = "请求 URL";
+"settings.customuploader.body" = "请求体";
+"settings.customuploader.file_form_name" = "文件表单字段名";
+"settings.customuploader.body_data" = "请求体数据（支持 {input}、{filename} 等）";
+"settings.customuploader.url_parameters" = "URL 参数";
+"settings.customuploader.headers" = "请求头";
+"settings.customuploader.body_arguments" = "请求体参数";
+"settings.customuploader.response" = "响应";
+"settings.customuploader.response_url" = "URL（如 {json:url}）";
+"settings.customuploader.thumbnail_url" = "缩略图 URL";
+"settings.customuploader.deletion_url" = "删除 URL";
+"settings.customuploader.error_message" = "错误信息";
+"settings.customuploader.syntax_help" = "语法：{json:path}、{regex:pattern|group}、{response}、{filename}、{random:a|b}、{base64:text}，与 Windows 版 ShareX 相同。";
+"settings.customuploader.value" = "值";
+"settings.customuploader.export_failed" = "导出失败";
+
+/* NativeMessagingSetup.swift */
+"settings.browser.accept_uploads" = "接受来自 ShareX 浏览器扩展的上传";
+"settings.browser.host_missing" = "找不到宿主程序，请运行随附的 SwiftX.app（Scripts/make-app.sh）。";
+"settings.browser.manifests_help" = "为 Chrome、Edge 和 Firefox 注册原生消息清单。之后需要重启浏览器。";
+
+/* Sources/EditorKit/EditorView.swift */
+"editor.window_title" = "SwiftX 图片编辑器";
+"editor.stroke_color" = "线条颜色";
+"editor.fill_color_help" = "矩形/椭圆的填充颜色（透明 = 不填充）";
+"editor.drop_shadow" = "投影";
+"editor.line_width" = "线宽";
+"editor.arrow_head_style" = "箭头样式";
+"editor.system_font" = "系统字体";
+"editor.font_family" = "字体";
+"editor.zoom_out" = "缩小";
+"editor.zoom_in" = "放大";
+"editor.zoom_percent" = "%d%%";
+"editor.expand_canvas" = "扩展画布";
+"editor.expand_canvas_points" = "扩展画布（点）";
+"editor.edge_top" = "上";
+"editor.edge_bottom" = "下";
+"editor.edge_left" = "左";
+"editor.edge_right" = "右";
+"editor.fill_color" = "填充颜色";
+"editor.expand" = "扩展";
+
+/* Sources/EditorKit/AnnotationModel.swift */
+"editor.tool.select" = "选择";
+"editor.tool.rectangle" = "矩形";
+"editor.tool.ellipse" = "椭圆";
+"editor.tool.line" = "直线";
+"editor.tool.arrow" = "箭头";
+"editor.tool.freehand" = "自由绘制";
+"editor.tool.text" = "文字";
+"editor.tool.speech_balloon" = "对话气泡";
+"editor.tool.step" = "步骤编号";
+"editor.tool.magnify" = "放大镜";
+"editor.tool.blur" = "模糊";
+"editor.tool.pixelate" = "像素化";
+"editor.tool.highlight" = "高亮";
+"editor.tool.smart_eraser" = "智能橡皮擦";
+"editor.tool.spotlight" = "聚光灯";
+"editor.tool.image" = "图片贴纸";
+"editor.tool.crop" = "裁剪";
+"editor.tool.cut_out" = "抠出";
+"editor.arrow_style.classic" = "经典";
+"editor.arrow_style.modern" = "现代";
+
+/* Sources/EffectsKit/EffectsCore.swift — effect-type display names (values are the original C# class names shown in the UI today) */
+"effects.filter.alpha" = "Alpha";
+"effects.filter.black_white" = "BlackWhite";
+"effects.filter.brightness" = "Brightness";
+"effects.filter.colorize" = "Colorize";
+"effects.filter.contrast" = "Contrast";
+"effects.filter.gamma" = "Gamma";
+"effects.filter.grayscale" = "Grayscale";
+"effects.filter.hue" = "Hue";
+"effects.filter.inverse" = "Inverse";
+"effects.filter.matrix_color" = "MatrixColor";
+"effects.filter.polaroid" = "Polaroid";
+"effects.filter.replace_color" = "ReplaceColor";
+"effects.filter.saturation" = "Saturation";
+"effects.filter.selective_color" = "SelectiveColor";
+"effects.filter.sepia" = "Sepia";
+"effects.filter.blur" = "Blur";
+"effects.filter.color_depth" = "ColorDepth";
+"effects.filter.edge_detect" = "EdgeDetect";
+"effects.filter.emboss" = "Emboss";
+"effects.filter.gaussian_blur" = "GaussianBlur";
+"effects.filter.glow" = "Glow";
+"effects.filter.matrix_convolution" = "MatrixConvolution";
+"effects.filter.mean_removal" = "MeanRemoval";
+"effects.filter.outline" = "Outline";
+"effects.filter.pixelate" = "Pixelate";
+"effects.filter.reflection" = "Reflection";
+"effects.filter.rgb_split" = "RGBSplit";
+"effects.filter.shadow" = "Shadow";
+"effects.filter.sharpen" = "Sharpen";
+"effects.filter.slice" = "Slice";
+"effects.filter.smooth" = "Smooth";
+"effects.filter.torn_edge" = "TornEdge";
+"effects.filter.wave_edge" = "WaveEdge";
+"effects.filter.auto_crop" = "AutoCrop";
+"effects.filter.canvas" = "Canvas";
+"effects.filter.crop" = "Crop";
+"effects.filter.flip" = "Flip";
+"effects.filter.force_proportions" = "ForceProportions";
+"effects.filter.resize" = "Resize";
+"effects.filter.rotate" = "Rotate";
+"effects.filter.rounded_corners" = "RoundedCorners";
+"effects.filter.scale" = "Scale";
+"effects.filter.skew" = "Skew";
+"effects.filter.draw_background" = "DrawBackground";
+"effects.filter.draw_background_image" = "DrawBackgroundImage";
+"effects.filter.draw_border" = "DrawBorder";
+"effects.filter.draw_checkerboard" = "DrawCheckerboard";
+"effects.filter.draw_image" = "DrawImage";
+"effects.filter.draw_particles" = "DrawParticles";
+"effects.filter.draw_text" = "DrawText";
+"effects.filter.draw_text_ex" = "DrawTextEx";
+
+/* Sources/EffectsKit/EffectsCore.swift — categories and errors */
+"effects.core.category.drawings" = "绘制";
+"effects.core.category.manipulations" = "变换";
+"effects.core.category.adjustments" = "调整";
+"effects.core.category.filters" = "滤镜";
+"effects.core.error.invalid_config" = "该文件不是有效的图片效果预设。";
+"effects.core.error.packaging_failed" = "打包图片效果预设失败。";
+
+/* HotkeyActions.swift */
+"notification.upload.folder_index_failed" = "文件夹索引失败";
+"notification.url_shortener.title" = "URL 缩短";
+"notification.url_shortener.could_not_shorten" = "无法缩短 %@。";
+"notification.url_shortener.shortened" = "URL 已缩短";
+"alert.clipboard.image_summary" = "图片 %d × %d";
+"notification.clipboard.upload_title" = "剪贴板上传";
+"notification.clipboard.empty" = "剪贴板是空的。";
+"alert.clipboard.upload_content_question" = "上传剪贴板内容？";
+"alert.upload.upload_button" = "上传";
+"alert.upload.text_title" = "上传文本";
+"alert.upload.url_prompt" = "要下载并上传的 URL";
+"alert.upload.shorten_url_prompt" = "要缩短的 URL";
+"pipeline.window.drop_to_upload" = "拖放以上传";
+"pipeline.drop_files_here" = "将文件拖到这里";
+
+/* UploadCoordinator.swift */
+"notification.upload.failed" = "上传失败";
+"notification.upload.could_not_encode_image" = "无法编码图片。";
+"notification.upload.could_not_read" = "无法读取 %@。";
+"alert.upload.large_file_question" = "上传大文件？";
+"alert.upload.large_file_info" = "%@ 大小为 %@。";
+"alert.upload.multi_question" = "上传 %d 个文件？";
+"alert.upload.multi_info" = "这将启动 %d 个上传任务。";
+"alert.upload.upload_all_button" = "全部上传";
+"notification.upload.download_too_large" = "下载内容过大";
+"notification.upload.download_too_large_body" = "%@ 超过了 %d MB 的限制。";
+"notification.upload.error_no_custom_uploader" = "未配置自定义上传器。请在“设置 → 自定义上传器”中导入 .sxcu 文件。";
+"notification.upload.error_not_implemented" = "目标“%@”尚未实现。";
+"notification.upload.skipped" = "已跳过上传";
+"notification.upload.disabled_in_tray" = "菜单栏中已禁用上传。";
+"notification.upload.stopped" = "已停止";
+"notification.url_shortener.failed" = "URL 缩短失败";
+"notification.upload.complete" = "上传完成";
+
+/* AfterCapturePipeline.swift */
+"notification.capture.action_failed" = "操作失败";
+"alert.capture.file_exists" = "“%@” 已存在";
+"alert.capture.file_exists_info" = "请选择如何处理这次新的截图。";
+"alert.capture.keep_both" = "保留两者";
+"alert.capture.overwrite" = "覆盖";
+"alert.capture.task_failed" = "截图后任务失败";
+"notification.pin.title" = "钉在屏幕上";
+"notification.pin.no_image" = "剪贴板中没有图片。";
+"pipeline.pin.copy_image" = "拷贝图片";
+"pipeline.pin.save_as" = "另存为…";
+"pipeline.pin.close_all" = "关闭所有钉图";
+
+/* RecordingCoordinator.swift */
+"notification.recording.converting" = "正在转换为 %@…";
+"notification.recording.conversion_failed_kept_mp4" = "%@ 转换失败，已保留 MP4";
+"notification.recording.failed" = "录制失败";
+"alert.recording.abort_question" = "放弃录制？";
+"alert.recording.abort_info" = "录制内容将被丢弃。";
+"alert.recording.abort_button" = "放弃";
+"alert.recording.keep_recording" = "继续录制";
+"notification.recording.ffmpeg_not_found" = "未找到 ffmpeg，将改为录制 H.264";
+"notification.recording.install_ffmpeg" = "请在 SwiftX 设置中安装 ffmpeg，以启用 WebM/WebP/APNG。";
+"alert.recording.failed" = "录制失败";
+"notification.recording.saved" = "录制已保存";
+
+/* CaptureCoordinator.swift */
+"notification.capture.custom_window_title" = "自定义窗口截取";
+"notification.capture.custom_window_unset" = "请先在 TaskSettings.json 中设置 CaptureCustomWindow。";
+"notification.capture.custom_window_no_match" = "没有找到匹配“%@”的窗口。";
+"alert.capture.failed" = "截取失败";
+"alert.capture.failed_info" = "%@\n\n如果这是权限问题，请在 SwiftX 设置中授予屏幕录制权限。";
+
+/* CLI.swift */
+"notification.cli.action_download_and_upload" = "下载并上传 %@";
+"notification.cli.action_upload_local_file" = "上传本地文件 %@";
+"alert.cli.action_import_custom_uploader" = "导入位于 %@ 的自定义上传器配置";
+"alert.cli.action_import_image_effect" = "导入位于 %@ 的图片效果预设";
+"alert.cli.action_run_on_file" = "运行 %@，作用于本地文件 %@";
+"alert.cli.action_run_clipboard_upload" = "运行 %@，它会上传当前剪贴板内容";
+"alert.cli.allow_action_question" = "允许此 SwiftX 操作？";
+"alert.cli.allow_action_info" = "另一个应用或网页请求 SwiftX 执行以下操作：\n\n%@\n\n只有在你自己发起的情况下才继续。";
+"notification.cli.blocked_request" = "SwiftX 已拦截一个请求";
+"notification.cli.blocked_request_body" = "已忽略来自其他应用或网页的请求：%@。";
+"alert.cli.action_browser_download_upload" = "来自浏览器扩展的下载并上传：\n%@";
+"alert.cli.action_browser_upload_text" = "上传来自浏览器扩展的文本";
+
+/* OAuthConnect.swift */
+"oauth.no_credentials" = "此版本的 SwiftX 未附带 %@ 应用凭据，因此无法连接。";
+"oauth.error.browser_open_failed" = "无法在浏览器中打开登录页面";
+"oauth.error.unexpected_response" = "浏览器返回了意外的响应";
+"oauth.error.token_exchange_failed" = "令牌交换失败：%@";
+"oauth.connected" = "已连接。%@ 现已可以使用。";
+"oauth.connection_failed" = "%@ 连接失败";
+
+/* PipelineWindows.swift */
+"pipeline.window.after_capture_tasks" = "截图后任务";
+"pipeline.file_name_label" = "文件名：";
+"pipeline.section.after_capture" = "截图后";
+"pipeline.section.after_upload" = "上传后";
+"pipeline.window.before_upload" = "上传前";
+"pipeline.before_upload_message" = "即将把 %@ 上传到 %@。你可以选择其他目标。";
+"pipeline.destination_label" = "目标：";
+"pipeline.destination.custom_uploader" = "自定义上传器";
+"pipeline.window.upload_complete" = "上传完成";
+"pipeline.link.url" = "URL";
+"pipeline.link.original_url" = "原始 URL";
+"pipeline.link.thumbnail_url" = "缩略图 URL";
+"pipeline.link.deletion_url" = "删除 URL";
+"pipeline.link.forum_bbcode" = "论坛 (BBCode)";
+"pipeline.link.html" = "HTML";
+"pipeline.link.markdown" = "Markdown";
+"pipeline.link.wiki" = "Wiki";
+
+/* QuickTaskMenu.swift */
+"quicktaskmenu.edit_this_menu" = "编辑此菜单…";
+"quicktaskmenu.window_title" = "快速任务菜单";
+"quicktaskmenu.separator" = "— 分隔线 —";
+"quicktaskmenu.separator_button" = "分隔线";
+"quicktaskmenu.name_label" = "名称：";
+"quicktaskmenu.select_preset_hint" = "请选择一个预设进行编辑。";
+
+/* Notifier.swift */
+"notification.capture.screenshot_captured" = "已截图";
+
+/* Sources/SwiftXApp/Views.swift — main window */
+"main.timerange.any" = "任意时间";
+"main.timerange.today" = "今天";
+"main.timerange.week" = "最近 7 天";
+"main.timerange.month" = "最近 30 天";
+"main.search_placeholder" = "搜索历史记录";
+"main.show_favorites_only" = "仅显示收藏";
+"main.import_history" = "导入历史记录…";
+"main.import_folder" = "导入文件夹…";
+"main.statistics" = "统计…";
+"main.settings" = "设置";
+"main.empty_placeholder" = "截图将显示在这里";
+"main.no_matches" = "没有匹配结果";
+"main.remove_favorite" = "取消收藏";
+"main.add_favorite" = "添加收藏";
+"main.open_url" = "打开 URL";
+"main.copy_file_path" = "拷贝文件路径";
+"main.import_folder_message" = "选择包含图片或录屏的文件夹，添加到历史记录";
+"main.import_folder_title" = "导入文件夹";
+"main.import_items_body" = "已导入 %d 项。";
+"main.import_history_message" = "选择 Windows 版 ShareX 的 History.json 或 History.xml";
+"main.import_history_title" = "导入历史记录";
+"main.import_history_failed" = "导入历史记录失败";
+"main.history_stats_title" = "历史记录统计";
+
+/* Sources/SwiftXApp/Views.swift — settings sidebar groups */
+"settings.group.app" = "应用";
+"settings.group.capture" = "截图";
+"settings.group.sharing" = "分享";
+"settings.group.automation" = "自动化";
+"settings.group.about" = "关于";
+
+/* Sources/SwiftXApp/Views.swift — settings panes (sidebar / navigation titles) */
+"settings.pane.general" = "通用";
+"settings.pane.menu_bar" = "菜单栏";
+"settings.pane.notifications" = "通知";
+"settings.pane.capture" = "截图";
+"settings.pane.recording" = "录制";
+"settings.pane.actions" = "外部程序";
+"settings.pane.watch_folders" = "监视文件夹";
+"settings.pane.destinations" = "上传目标";
+"settings.pane.uploads" = "上传";
+"settings.pane.custom_uploader" = "自定义上传器";
+"settings.pane.hotkeys" = "快捷键";
+"settings.pane.updates" = "更新";
+"settings.pane.about" = "关于";
+
+/* Sources/SwiftXApp/Views.swift — About pane */
+"settings.about.version" = "版本 %@";
+"settings.about.project_page" = "项目主页";
+"settings.about.report_issue" = "报告问题";
+"settings.about.section.credits" = "致谢";
+"settings.about.developed_by" = "开发者";
+"settings.about.derived_from" = "衍生自";
+"settings.about.not_affiliated" = "SwiftX 与 ShareX 团队没有关联，也未获其认可。";
+"settings.about.section.license" = "许可证";
+"settings.about.license_body" = "SwiftX 是自由软件：你可以依据 GNU 通用公共许可证第 3 版的条款重新分发和/或修改它。本软件不提供任何担保。";
+"settings.about.view_license" = "查看完整许可证";
+
+/* Sources/SwiftXApp/Views.swift — General pane (incl. backup import/export and permissions) */
+"settings.general.section.permissions" = "权限";
+"settings.general.section.browser_extension" = "浏览器扩展";
+"settings.general.section.backup" = "备份";
+"settings.general.export_settings" = "导出设置…";
+"settings.general.import_settings" = "导入设置…";
+"settings.general.backup_hint" = "备份包含设置、快捷键、效果预设和自定义上传器。API 密钥和 OAuth 令牌保存在钥匙串中，不会被导出——在另一台 Mac 上恢复后需要重新输入或重新连接。历史记录不包含在内，请使用主窗口的导入工具。导入也支持 Windows 版 ShareX 的 .sxb 备份，包括其上传历史。";
+"settings.general.section.saved_files" = "保存的文件";
+"settings.general.screenshots_folder" = "截图文件夹";
+"settings.general.subfolder_pattern" = "子文件夹格式（留空 = 不使用子文件夹）";
+"settings.general.name_pattern" = "文件名格式";
+"settings.general.name_pattern_active_window" = "文件名格式（当前窗口）";
+"settings.general.name_pattern_hint" = "占位符：%y 年，%mo 月，%d 日，%h 时，%mi 分，%s 秒，%pn 应用名称，%t 窗口标题，%width 宽，%height 高，%rn{6} 随机六位数字。示例：%y-%mo-%d_%h-%mi-%s";
+"settings.general.file_exist_action" = "文件名已存在时";
+"settings.general.exist_unique" = "添加编号（名称_1）";
+"settings.general.exist_ask" = "询问";
+"settings.general.exist_overwrite" = "覆盖";
+"settings.general.exist_skip" = "跳过保存";
+"settings.general.export_failed" = "导出设置失败";
+"settings.general.import_panel_message" = "选择 SwiftX 设置备份或 Windows 版 ShareX 的 .sxb 备份";
+"settings.general.import_failed" = "导入设置失败";
+"settings.general.replace_title" = "替换当前设置？";
+"settings.general.replace_body" = "设置、快捷键和自定义上传器将被备份内容替换。钥匙串中的密钥不包含在备份中，需要重新输入。";
+"settings.general.replace" = "替换";
+"settings.general.restored_title" = "设置已恢复";
+"settings.general.sharex_import_title" = "导入 Windows 版 ShareX 备份？";
+"settings.general.sharex_import_body" = "来自 %@ 的设置、快捷键和自定义上传器将合并到当前配置中。没有 macOS 对应项的内容（Windows 路径、OAuth 账户、仅限 Windows 的快捷键）会被跳过。上传历史也可以导入——以后重复导入会造成重复记录。";
+"settings.general.import" = "导入";
+"settings.general.import_without_history" = "导入但不含历史记录";
+"settings.general.summary.settings_imported" = "设置已导入。";
+"settings.general.summary.uploaders" = "%d 个自定义上传器。";
+"settings.general.summary.hotkeys" = "%d 个快捷键。";
+"settings.general.summary.hotkeys_skipped" = "%d 个快捷键，其中 %d 个因没有 macOS 按键而跳过。";
+"settings.general.summary.history" = "%d 条历史记录。";
+"settings.general.sharex_imported_title" = "ShareX 备份已导入";
+"settings.general.sharex_import_failed" = "导入 ShareX 备份失败";
+"settings.general.permission.screen_recording" = "屏幕录制";
+"settings.general.permission.screen_recording_detail" = "所有截图和录制功能都需要此权限。";
+"settings.general.permission.accessibility" = "辅助功能";
+"settings.general.permission.accessibility_detail" = "窗口吸附、滚动截屏和窗口工具需要此权限。";
+"settings.general.permission.request" = "请求";
+"settings.general.permission.open_system_settings" = "打开系统设置";
+
+/* Sources/SwiftXApp/Views.swift — Menu Bar pane */
+"settings.menubar.section.icon" = "菜单栏图标";
+"settings.menubar.left_click" = "单击左键";
+"settings.menubar.action.open_menu" = "打开菜单";
+"settings.menubar.action.open_main_window" = "打开主窗口";
+"settings.menubar.action.capture_region" = "截取区域";
+"settings.menubar.action.capture_fullscreen" = "截取全屏";
+"settings.menubar.action.capture_active_window" = "截取当前窗口";
+"settings.menubar.action.upload_clipboard" = "从剪贴板上传";
+"settings.menubar.action.upload_file" = "上传文件…";
+"settings.menubar.action.image_editor" = "图片编辑器";
+"settings.menubar.action.open_screenshots_folder" = "打开截图文件夹";
+"settings.menubar.right_click_hint" = "右键始终打开菜单。";
+"settings.menubar.show_progress" = "在图标上显示上传进度";
+"settings.menubar.show_recent" = "显示“最近”子菜单";
+"settings.menubar.recent_count" = "显示的最近记录数（1–30）";
+"settings.menubar.section.menu_items" = "菜单内容";
+"settings.menubar.menu_items" = "菜单项";
+"settings.menubar.menu_items_hint" = "未勾选的项目会从菜单栏菜单中隐藏。“设置”和“退出”始终保留，录制进行中时录制控制按钮也会保持可见。";
+"settings.menubar.section.actions_toolbar" = "操作工具栏";
+"settings.menubar.add_button" = "添加按钮";
+"settings.menubar.lock_toolbar" = "锁定工具栏位置";
+"settings.menubar.toolbar_at_launch" = "启动时打开工具栏";
+"settings.menubar.toolbar_reopen_hint" = "一个浮动的截图按钮栏，与菜单栏图标分开。修改按钮或锁定设置后，请重新打开它以生效。";
+
+/* Sources/SwiftXApp/Views.swift — Notifications pane */
+"settings.notifications.section.banners" = "横幅";
+"settings.notifications.section.sounds" = "声音";
+"settings.notifications.show_banners" = "显示通知横幅";
+"settings.notifications.suppress_fullscreen" = "全屏应用运行时不显示";
+"settings.notifications.sound_after_capture" = "截图后播放声音";
+"settings.notifications.custom_capture_sound" = "自定义截图声音";
+"settings.notifications.sound_after_upload" = "上传后播放声音";
+"settings.notifications.custom_completion_sound" = "自定义完成声音";
+"settings.notifications.custom_error_sound" = "自定义错误声音";
+"settings.notifications.sound_file" = "声音文件";
+"settings.notifications.banner_hint" = "上传横幅提供“拷贝 URL”/“打开”按钮；文件横幅提供“在访达中显示”/“标注”/“删除”按钮。点击横幅本身会打开 URL 或显示文件。";
+
+/* Sources/SwiftXApp/Views.swift — Capture pane */
+"settings.capture.screenshot_delay" = "截图延迟（秒，0 = 关闭）";
+"settings.capture.show_cursor" = "截图中显示光标";
+"settings.capture.section.after_capture" = "截图后";
+"settings.capture.after_capture_hint" = "每次截图都会从上到下依次执行这些任务。同样的列表也会出现在截图后窗口和快速任务预设中。";
+"settings.capture.section.effects" = "图片效果流程";
+"settings.capture.effects_window" = "截图后打开效果窗口";
+"settings.capture.effects_region_only" = "仅对区域截图应用效果";
+"settings.capture.effects_random" = "每次截图随机使用一个预设";
+"settings.capture.effects_hint" = "在执行“添加图片效果”任务时生效（快速任务、截图后窗口）。预设可在“工具 → 图片效果”中管理。";
+"settings.capture.section.image_format" = "图片格式";
+"settings.capture.format" = "格式";
+"settings.capture.jpeg_quality" = "JPEG 质量（1–100）";
+"settings.capture.png_bit_depth" = "PNG 位深";
+"settings.capture.automatic" = "自动";
+"settings.capture.png_32bit" = "32 位（保留透明度）";
+"settings.capture.png_24bit" = "24 位（去除透明度）";
+"settings.capture.gif_palette" = "GIF 调色板";
+"settings.capture.gif_256" = "256 色";
+"settings.capture.gif_16" = "16 色（在 macOS 上按 256 色编码）";
+"settings.capture.gif_grayscale" = "灰度";
+"settings.capture.auto_jpeg" = "大尺寸截图使用 JPEG";
+"settings.capture.auto_jpeg_size" = "宽或高超过此值时使用 JPEG（像素）";
+"settings.capture.auto_jpeg_quality" = "自动 JPEG 质量（1–100）";
+"settings.capture.section.thumbnail" = "缩略图";
+"settings.capture.thumbnail_width" = "缩略图宽度（0 = 按高度计算）";
+"settings.capture.thumbnail_height" = "缩略图高度（0 = 按宽度计算）";
+"settings.capture.thumbnail_name" = "文件名后缀";
+"settings.capture.thumbnail_check_size" = "仅当图片大于缩略图时生成";
+"settings.capture.thumbnail_hint" = "开启“将缩略图保存到文件”后，缩略图会保存在截图旁边，文件名后附加上面的后缀。";
+
+/* Sources/SwiftXApp/Views.swift — Recording pane (incl. ffmpeg status) */
+"settings.recording.section.video" = "视频";
+"settings.recording.video_codec" = "视频编码";
+"settings.recording.codec_h264" = "H.264（兼容性最好）";
+"settings.recording.codec_hevc" = "HEVC（文件更小）";
+"settings.recording.codec_vp9" = "WebM / VP9（需要 ffmpeg）";
+"settings.recording.codec_vp8" = "WebM / VP8（需要 ffmpeg）";
+"settings.recording.codec_webp" = "WebP 动画（需要 ffmpeg）";
+"settings.recording.codec_apng" = "APNG 动画（需要 ffmpeg）";
+"settings.recording.video_fps" = "视频帧率（1–60 fps）";
+"settings.recording.gif_fps" = "GIF 帧率（1–30 fps）";
+"settings.recording.two_pass" = "两遍编码（VP9/VP8，需要 ffmpeg）";
+"settings.recording.section.session" = "录制会话";
+"settings.recording.start_delay" = "开始倒计时（秒，0 = 立即开始）";
+"settings.recording.fixed_duration" = "固定时长";
+"settings.recording.stop_after" = "时长（秒）";
+"settings.recording.confirm_abort" = "放弃录制前需要确认";
+"settings.recording.show_cursor" = "录制中显示光标";
+"settings.recording.section.audio" = "音频";
+"settings.recording.system_audio" = "录制系统声音";
+"settings.recording.microphone" = "录制麦克风";
+"settings.recording.audio_hint" = "音频仅适用于视频录制；GIF 始终没有声音。麦克风录制需要 macOS 15 及“麦克风”权限（首次使用时会询问）。";
+"settings.recording.section.external_tools" = "外部工具";
+"settings.recording.custom_ffmpeg_args" = "自定义 ffmpeg 参数";
+"settings.recording.ffmpeg_args_hint" = "应用于转码格式（VP9/VP8/WebP/APNG），替代内置预设。示例：-c:v libvpx-vp9 -crf 24 -b:v 0";
+"settings.recording.ffmpeg_installed" = "ffmpeg 已安装";
+"settings.recording.ffmpeg_not_installed" = "ffmpeg 未安装";
+"settings.recording.ffmpeg_hint" = "导出 WebM/WebP/APNG 需要此组件。未安装时，这些录制会回退为 H.264。";
+"settings.recording.install_homebrew" = "通过 Homebrew 安装";
+"settings.recording.get_homebrew" = "获取 Homebrew";
+
+/* Sources/SwiftXApp/Views.swift — Destinations pane */
+"settings.destinations.section.upload_destinations" = "上传目标";
+"settings.destinations.image_uploads" = "图片上传";
+"settings.destinations.text_uploads" = "文本上传";
+"settings.destinations.file_uploads" = "文件与视频上传";
+"settings.destinations.destinations_hint" = "截图使用图片目标；录制和其他文件使用文件目标。在下方选择单独的自定义上传器之前，文本和文件上传会跟随图片目标。";
+"settings.destinations.not_valid_for" = "%@ — 不适用于%@上传";
+"settings.destinations.unavailable_suffix" = "%@ — 不可用";
+"settings.destinations.section.custom_uploaders" = "自定义上传器";
+"settings.destinations.no_custom_uploaders" = "尚未导入自定义上传器。请在“设置 → 自定义上传器”中使用“导入…”——任何社区提供的 .sxcu 文件都可以。";
+"settings.destinations.image_uploader" = "图片上传器";
+"settings.destinations.text_uploader" = "文本上传器";
+"settings.destinations.file_uploader" = "文件上传器";
+"settings.destinations.same_as_image" = "与图片相同";
+"settings.destinations.reconnect" = "重新连接 %@…";
+"settings.destinations.connect" = "连接 %@…";
+"settings.destinations.connected" = "已连接";
+"settings.destinations.disconnect" = "断开连接";
+"settings.destinations.oauth_connected_hint" = "SwiftX 已获授权上传到你的 %@ 账户。";
+"settings.destinations.oauth_signin_hint" = "请登录你的 %@ 账户以授权 SwiftX。";
+"settings.destinations.oauth_unavailable_hint" = "此版本未附带 %@ 应用凭据，因此无法使用 %@ 上传。正式发布版包含这些凭据。";
+"settings.destinations.s3_access_key" = "访问密钥 ID";
+"settings.destinations.s3_secret_key" = "私有访问密钥";
+"settings.destinations.s3_region" = "区域";
+"settings.destinations.s3_bucket" = "存储桶";
+"settings.destinations.s3_object_prefix" = "对象前缀";
+"settings.destinations.s3_endpoint" = "自定义端点（可选，用于兼容 S3 的服务）";
+"settings.destinations.b2_key_id" = "B2 应用密钥 ID";
+"settings.destinations.b2_key" = "B2 应用密钥";
+"settings.destinations.b2_bucket" = "B2 存储桶";
+"settings.destinations.upload_path" = "上传路径（可使用文件名格式）";
+"settings.destinations.b2_use_custom_url" = "使用自定义 URL";
+"settings.destinations.b2_custom_url" = "自定义 URL（如 https://cdn.example.com）";
+"settings.destinations.azure_account" = "Azure 账户名";
+"settings.destinations.azure_key" = "Azure 访问密钥";
+"settings.destinations.azure_container" = "容器";
+"settings.destinations.azure_environment" = "环境";
+"settings.destinations.azure_custom_domain" = "自定义域名（可选）";
+"settings.destinations.owncloud_server" = "服务器地址（https://cloud.example.com）";
+"settings.destinations.owncloud_username" = "用户名";
+"settings.destinations.owncloud_password" = "密码（建议使用应用专用密码）";
+"settings.destinations.remote_folder" = "远程文件夹";
+"settings.destinations.seafile_api_url" = "Seafile API 地址（https://seafile.example.com/api2）";
+"settings.destinations.seafile_token" = "认证令牌";
+"settings.destinations.seafile_repo_id" = "资料库 (repo) ID";
+"settings.destinations.pushbullet_token" = "Pushbullet 访问令牌";
+"settings.destinations.pushbullet_hint" = "会将文件推送到该账户的所有设备。";
+"settings.destinations.pomf_upload_url" = "Pomf 上传地址（https://yourhost/upload.php）";
+"settings.destinations.pomf_result_url" = "Pomf 结果地址（会加在相对文件名之前）";
+"settings.destinations.vgyme_user_key" = "vgy.me 用户密钥（可选，用于把上传关联到你的账户）";
+"settings.destinations.sul_api_key" = "s-ul API 密钥";
+"settings.destinations.lobfile_api_key" = "LobFile API 密钥";
+"settings.destinations.puush_api_key" = "Puush API 密钥（puush.me → Account → Settings）";
+"settings.destinations.chevereto_upload_url" = "Chevereto 上传地址（https://yoursite/api/1/upload）";
+"settings.destinations.chevereto_api_key" = "Chevereto API 密钥";
+"settings.destinations.chevereto_direct_url" = "使用图片直链";
+"settings.destinations.streamable_email" = "Streamable 邮箱";
+"settings.destinations.streamable_password" = "Streamable 密码";
+"settings.destinations.uguu_hint" = "无需配置——文件是临时的（最长保存 48 小时）。";
+
+/* Sources/SwiftXApp/UploadsSettingsView.swift — Uploads pane */
+"settings.uploads.section.upload_behavior" = "上传行为";
+"settings.uploads.disable_uploads" = "禁用所有上传";
+"settings.uploads.upload_limit" = "最大同时上传数（1–25）";
+"settings.uploads.retry_uploads" = "上传失败后重试";
+"settings.uploads.retry_attempts" = "重试次数（1–10）";
+"settings.uploads.multi_upload_warning" = "上传超过 10 个文件前提醒";
+"settings.uploads.large_file_warning" = "上传超过 100 MB 的文件前提醒";
+"settings.uploads.section.file_naming" = "上传文件命名";
+"settings.uploads.use_name_pattern" = "按文件名格式重命名上传文件";
+"settings.uploads.name_pattern_hint" = "上传文件会按“设置 → 通用 → 保存的文件”中的格式重命名。关闭时保留原始文件名。";
+"settings.uploads.replace_problematic" = "替换有问题的字符（空格 → 下划线）";
+"settings.uploads.custom_timezone" = "文件名格式中使用自定义时区";
+"settings.uploads.timezone_identifier" = "时区标识符";
+"settings.uploads.timezone_hint" = "示例：UTC、America/New_York、Asia/Tokyo。无法识别的标识符将使用本地时间。";
+"settings.uploads.section.clipboard_upload" = "剪贴板上传";
+"settings.uploads.clipboard_url_contents" = "拷贝的是 URL：上传其内容";
+"settings.uploads.clipboard_shorten" = "拷贝的是 URL：改为缩短";
+"settings.uploads.clipboard_share" = "拷贝的是 URL：改为分享";
+"settings.uploads.clipboard_index_folder" = "拷贝的是文件夹：上传 HTML 索引";
+"settings.uploads.clear_clipboard" = "剪贴板上传后清空剪贴板";
+"settings.uploads.section.after_upload" = "上传后";
+"settings.uploads.copy_url" = "将 URL 拷贝到剪贴板";
+"settings.uploads.open_url" = "在浏览器中打开 URL";
+"settings.uploads.shorten_url" = "上传后缩短 URL";
+"settings.uploads.url_shortener" = "URL 缩短服务";
+"settings.uploads.bitly_token" = "bit.ly 访问令牌";
+"settings.uploads.bitly_domain" = "bit.ly 自定义域名（可选）";
+"settings.uploads.bitly_hint" = "在 bitly.com → Settings → Developer settings → API 中生成令牌。";
+"settings.uploads.polr_api_url" = "Polr API 地址（https://yoursite/api/v2/action/shorten）";
+"settings.uploads.polr_api_key" = "Polr API 密钥";
+"settings.uploads.kutt_host" = "Kutt 主机";
+"settings.uploads.kutt_api_key" = "Kutt API 密钥";
+"settings.uploads.yourls_api_url" = "YOURLS API 地址（https://yoursite/yourls-api.php）";
+"settings.uploads.yourls_signature" = "YOURLS 签名";
+"settings.uploads.zws_api_url" = "ZWS API 地址（留空 = api.zws.im）";
+"settings.uploads.zws_token" = "ZWS 令牌（可选）";
+"settings.uploads.share_url" = "上传后分享 URL（打开浏览器）";
+"settings.uploads.sharing_service" = "分享服务";
+"settings.uploads.show_qr_code" = "显示 URL 的二维码";
+"settings.uploads.show_after_upload_window" = "显示上传后窗口";
+"settings.uploads.section.url_processing" = "URL 处理";
+"settings.uploads.clipboard_format" = "剪贴板格式";
+"settings.uploads.open_url_format" = "打开 URL 的格式";
+"settings.uploads.notification_format" = "通知格式";
+"settings.uploads.result_hint" = "$result 会被替换为最终 URL，例如 Markdown 可用 ![]($result)。";
+"settings.uploads.early_copy" = "提前拷贝 URL（在缩短和格式化之前）";
+"settings.uploads.force_https" = "结果 URL 强制使用 HTTPS";
+"settings.uploads.regex_replace" = "用正则替换结果 URL";
+"settings.uploads.regex_pattern" = "匹配模式";
+"settings.uploads.regex_replacement" = "替换内容（$1 表示分组）";
+"settings.uploads.auto_shorten_length" = "超过此长度的 URL 自动缩短（字符数，0 = 关闭）";
+
+/* Sources/UploadKit/DestinationCatalog.swift */
+"destination.kind.image" = "图片";
+"destination.kind.text" = "文本";
+"destination.kind.file" = "文件";
+"destination.custom_uploader" = "自定义上传器";
+
+/* Sources/UploadKit/URLShortener.swift */
+"upload.service.polr_self_hosted" = "Polr（自托管）";
+"upload.service.yourls_self_hosted" = "YOURLS（自托管）";
+"upload.error.shortener_failed" = "URL 缩短失败：%@";
+"upload.error.shortener_empty_response" = "URL 缩短服务返回了空响应。";
+"upload.error.shortener_not_configured" = "未配置 URL 缩短服务：%@。请参阅“设置 → 上传”。";
+"upload.error.invalid_url" = "URL 无效";
+"upload.error.invalid_service_url" = "%@ 的 URL 无效";
+"upload.error.config.bitly_token" = "bit.ly 访问令牌";
+"upload.error.config.polr" = "Polr API 地址和密钥";
+"upload.error.config.kutt" = "Kutt API 密钥";
+"upload.error.config.yourls_url" = "YOURLS API 地址";
+"upload.error.config.yourls_credentials" = "YOURLS 签名或用户名/密码";
+
+/* Sources/UploadKit/URLSharingService.swift */
+"upload.service.email" = "邮件";
+
+/* Sources/UploadKit/SimpleHostUploader.swift */
+"upload.service.pomf_clone" = "Pomf 类站点";
+"upload.service.chevereto_self_hosted" = "Chevereto（自托管）";
+"upload.error.host_generic" = "%@ 错误";
+"upload.error.puush.auth_failure" = "身份验证失败。";
+"upload.error.puush.checksum" = "校验和错误。";
+"upload.error.puush.storage_full" = "账户剩余存储空间不足。";
+"upload.error.puush.connection" = "连接错误。";
+
+/* Sources/UploadKit/SyntaxParser.swift */
+"upload.error.syntax.empty_function_name" = "函数名不能为空。";
+"upload.error.syntax.unknown_function" = "无效的函数名：%@";
+"upload.error.syntax.missing_parameters" = "函数“%@”的最少参数数量为 %d。";
+"upload.error.syntax.unsupported_function" = "macOS 版目前尚不支持函数“%@”。";
+"upload.error.syntax.no_response_available" = "函数“%@”需要响应数据，无法用于请求中。";
+
+/* Sources/UploadKit/OAuth/OAuthCore.swift */
+"upload.error.oauth.not_configured" = "%@ 需要 OAuth 应用凭据。请在“设置 → 上传目标”中添加客户端 ID。";
+"upload.error.oauth.not_authenticated" = "未连接到 %@。请在“设置 → 上传目标”中点击“连接”。";
+"upload.error.oauth.token_refresh_failed" = "无法刷新 %@ 的会话，请在设置中重新连接。";
+"upload.error.oauth.invalid_token_response" = "授权服务器返回了意外的响应。";
+"upload.error.oauth.authorization_failed" = "授权失败：%@";
+
+/* Sources/UploadKit/OAuth/LoopbackRedirect.swift */
+"upload.error.oauth.loopback_port_failed" = "无法打开本地回环端口：%@";
+"upload.error.oauth.loopback_port_timeout" = "无法打开本地回环端口（超时）";
+"upload.error.oauth.browser_timeout" = "等待浏览器响应超时";
+"upload.service.oauth_close_page" = "你可以关闭此窗口，返回 SwiftX。";
+
+/* Sources/UploadKit/AmazonS3.swift */
+"upload.error.s3.incomplete_settings" = "Amazon S3 需要访问密钥、私有密钥、区域和存储桶。";
+"upload.error.s3.invalid_endpoint" = "无效的 S3 端点：%@";
+
+/* Sources/UploadKit/AzureStorage.swift */
+"upload.error.azure.invalid_key" = "Azure 访问密钥不是有效的 base64 格式。";
+
+/* Sources/UploadKit/BackblazeB2.swift */
+"upload.error.b2.bucket_not_found" = "未找到 B2 存储桶“%@”。";
+
+/* Sources/UploadKit/CustomUploaderService.swift */
+"upload.error.missing_request_url" = "自定义上传器没有设置请求 URL。";
+"upload.error.invalid_request_url" = "无效的请求 URL：%@";
+"upload.error.http_failed" = "上传失败（HTTP %d）：%@";
+"upload.error.empty_result" = "上传器没有返回 URL。";
+
+/* Sources/UploadKit/TokenHostUploaders.swift */
+"upload.service.pushbullet_body" = "通过 SwiftX 发送";
+
+/* Sources/CaptureKit/FFmpeg.swift */
+"capture.format.h264_videotoolbox" = "H.264（VideoToolbox 硬件加速）";
+"capture.format.hevc_videotoolbox" = "HEVC（VideoToolbox 硬件加速）";
+"capture.format.webp_animation" = "WebP 动画";
+"capturekit.error.ffmpeg_not_installed" = "未安装 ffmpeg";
+"capturekit.error.ffmpeg_exit_status" = "ffmpeg 退出，状态码 %d";
+
+/* Sources/CaptureKit/ScreenCapture.swift */
+"capturekit.error.capture.no_display" = "找不到截取区域所在的显示器。";
+"capturekit.error.capture.no_window" = "找不到前台应用的可截取窗口。";
+"capturekit.error.capture.crop_failed" = "裁剪截图失败。";
+
+/* Sources/CaptureKit/ScreenRecorder.swift */
+"capturekit.error.recording.no_display" = "找不到录制区域所在的显示器。";
+"capturekit.error.recording.no_window" = "找不到前台应用的可录制窗口。";
+"capturekit.error.recording.no_frames" = "录制没有采集到任何画面。";
+"capturekit.error.recording.writer_failed" = "无法写入录制文件：%@";
+"capturekit.error.recording.gif_destination" = "无法创建 GIF 输出";
+"capturekit.error.recording.gif_finalize" = "无法完成 GIF 生成";
+
+/* Sources/CaptureKit/ImageWriter.swift */
+"capturekit.error.image_encoding_failed" = "图片编码失败。";
+
+/* Sources/ToolsKit/AIClient.swift */
+"toolskit.error.ai.missing_key" = "请先在 AI 分析窗口中设置 API 密钥。";
+"toolskit.error.ai.bad_url" = "AI 服务的基础 URL 无效。";
+"toolskit.error.ai.encoding_failed" = "图片编码失败。";
+"toolskit.error.ai.http" = "AI 服务返回 HTTP %d：%@";
+"toolskit.error.ai.empty_response" = "AI 服务没有返回内容。";
+
+/* Sources/ToolsKit/BackgroundRemover.swift */
+"toolskit.error.background.no_subject" = "图片中没有检测到前景主体。";
+"toolskit.error.background.render_failed" = "无法渲染蒙版后的图片。";
+
+/* Sources/ToolsKit/ImageMetadata.swift */
+"toolskit.error.metadata.unreadable" = "无法将该文件读取为图片。";
+"toolskit.error.metadata.unwritable" = "无法重新写入图片。";
+
+/* Sources/HistoryKit/HistoryStats.swift */
+"history.stats.item_counts" = "历史记录条目数：";
+"history.stats.total" = "总计：%d";
+"history.stats.yearly_usages" = "按年份统计：";
+"history.stats.file_extensions" = "文件扩展名：";
+"history.stats.hosts" = "主机：";
+"history.stats.process_names" = "进程名称：";
+"history.stats.empty" = "（空）";
+
+/* Sources/SharedKit/TaskFlags.swift */
+"tasks.show_quick_task_menu" = "显示快速任务菜单";
+"tasks.show_after_capture_window" = "显示截图后窗口";
+"tasks.beautify_image" = "美化图片";
+"tasks.add_image_effects" = "添加图片效果";
+"tasks.annotate_image" = "标注图片";
+"tasks.copy_image_to_clipboard" = "将图片拷贝到剪贴板";
+"tasks.pin_to_screen" = "钉在屏幕上";
+"tasks.send_image_to_printer" = "将图片发送到打印机";
+"tasks.save_image_to_file" = "将图片保存到文件";
+"tasks.save_image_to_file_with_dialog" = "通过对话框将图片保存到文件";
+"tasks.save_thumbnail_image_to_file" = "将缩略图保存到文件";
+"tasks.perform_actions" = "执行操作";
+"tasks.copy_file_to_clipboard" = "将文件拷贝到剪贴板";
+"tasks.copy_file_path_to_clipboard" = "将文件路径拷贝到剪贴板";
+"tasks.copy_folder_path_to_clipboard" = "将文件夹路径拷贝到剪贴板";
+"tasks.show_in_explorer" = "在访达中显示";
+"tasks.analyze_image" = "分析图片";
+"tasks.scan_qr_code" = "扫描二维码";
+"tasks.do_ocr" = "执行文字识别";
+"tasks.show_before_upload_window" = "显示上传前窗口";
+"tasks.upload_image_to_host" = "将图片上传到服务器";
+"tasks.delete_file" = "删除文件";
+"tasks.show_after_upload_window" = "显示上传后窗口";
+"tasks.use_url_shortener" = "使用 URL 缩短服务";
+"tasks.share_url" = "分享 URL";
+"tasks.copy_url_to_clipboard" = "将 URL 拷贝到剪贴板";
+"tasks.open_url" = "打开 URL";
+"tasks.show_qr_code" = "显示二维码";
+
+/* Sources/SharedKit/SettingsBackup.swift */
+"backup.tool_failed" = "归档工具以状态码 %d 退出。";
+
+/* Sources/SwiftXApp/ToolWindows.swift */
+"toolui.window.ocr" = "文字识别";
+"toolui.ocr.failed_title" = "文字识别失败";
+"toolui.ruler.title" = "标尺 — %d × %d";
+"toolui.ruler.body" = "对角线 %.1f 像素，角度 %.1f° — 尺寸已拷贝到剪贴板";
+"toolui.window.metadata" = "元数据 — %@";
+"toolui.metadata.strip_panel_message" = "所选图片将被重新写入，并去除元数据。";
+"toolui.metadata.stripped_title" = "元数据已清除";
+"toolui.metadata.strip_failed_title" = "清除元数据失败";
+"toolui.metadata.strip_button" = "清除元数据";
+"toolui.metadata.read_failed" = "无法读取元数据。";
+"toolui.window.hash_checker" = "哈希校验";
+"toolui.window.qr_code" = "二维码";
+"toolui.window.qr_decoded" = "二维码 — 解码结果";
+"toolui.window.color_picker" = "取色器";
+"toolui.qr.notify_title" = "二维码";
+"toolui.qr.none_found" = "未找到二维码。";
+"toolui.qr.content" = "内容";
+"toolui.qr.image_label" = "二维码";
+"toolui.qr.enter_content" = "输入要编码的内容";
+"toolui.qr.copy_image" = "拷贝图片";
+"toolui.qr.save" = "存储…";
+"toolui.qr.decode_file" = "解码文件…";
+"toolui.qr.scan_region" = "扫描区域…";
+"toolui.color.screen_picker_title" = "屏幕取色器";
+"toolui.color.copied_body" = "%@ — RGB %@ 已拷贝";
+"toolui.color.color" = "颜色";
+"toolui.color.pick_from_screen" = "从屏幕取色…";
+"toolui.color.copy_as" = "拷贝为";
+"toolui.color.hex" = "十六进制";
+"toolui.color.rgb" = "RGB";
+"toolui.color.hsb" = "HSB";
+"toolui.color.cmyk" = "CMYK";
+"toolui.color.decimal" = "十进制";
+"toolui.color.copy_help" = "拷贝 %@";
+"toolui.hash.file" = "文件";
+"toolui.hash.algorithm" = "算法";
+"toolui.hash.result" = "结果";
+"toolui.hash.target" = "目标值（粘贴以比对）";
+"toolui.hash.match" = "哈希值一致";
+"toolui.hash.mismatch" = "哈希值不一致";
+"toolui.hash.read_failed" = "无法读取文件";
+"toolui.text_result.characters" = "%d 个字符";
+"toolui.copy_all" = "全部拷贝";
+"toolui.no_file_selected" = "未选择文件";
+
+/* Sources/SwiftXApp/ImageToolViews.swift */
+"toolui.window.image_viewer" = "图片查看器";
+"toolui.window.image_combiner" = "图片拼接";
+"toolui.window.image_splitter" = "图片切割";
+"toolui.window.image_thumbnailer" = "图片缩略图";
+"toolui.window.background_remover" = "抠图 — %@";
+"toolui.window.image_comparer" = "图片对比";
+"toolui.viewer.load_failed" = "无法加载 %@";
+"toolui.viewer.position" = "%@（第 %d 张，共 %d 张）";
+"toolui.filelist.add_images" = "添加图片…";
+"toolui.filelist.clear" = "清空";
+"toolui.filelist.count" = "%d 张图片";
+"toolui.combiner.orientation" = "方向";
+"toolui.combiner.alignment" = "对齐";
+"toolui.combiner.orientation.horizontal" = "水平";
+"toolui.combiner.orientation.vertical" = "垂直";
+"toolui.combiner.alignment.leading_or_top" = "左 / 上";
+"toolui.combiner.alignment.center" = "居中";
+"toolui.combiner.alignment.trailing_or_bottom" = "右 / 下";
+"toolui.combiner.spacing" = "间距：%d 像素";
+"toolui.combiner.wrap_after" = "每 %d 张换行";
+"toolui.combiner.wrap_help" = "0 = 单行/单列";
+"toolui.combiner.combine_save" = "拼接并存储…";
+"toolui.combiner.notify_title" = "图片拼接";
+"toolui.combiner.read_failed" = "部分文件无法读取。";
+"toolui.splitter.image" = "图片";
+"toolui.splitter.rows" = "行数：%d";
+"toolui.splitter.columns" = "列数：%d";
+"toolui.splitter.split_save" = "切割并存储…";
+"toolui.splitter.choose_folder" = "选择保存切片的位置";
+"toolui.splitter.notify_title" = "图片切割";
+"toolui.splitter.grid_too_large" = "网格大小超过了图片尺寸。";
+"toolui.thumbnailer.max_width" = "最大宽度：%d 像素";
+"toolui.thumbnailer.max_height" = "最大高度：%d 像素";
+"toolui.thumbnailer.choose_folder" = "选择保存缩略图的位置";
+"toolui.thumbnailer.notify_title" = "图片缩略图";
+"toolui.thumbnailer.saved" = "已保存 %d / %d 张缩略图。";
+"toolui.generate" = "生成…";
+"toolui.bgremover.isolating" = "正在分离主体…";
+"toolui.bgremover.save_as" = "另存为…";
+"toolui.comparer.first" = "第一张图片…";
+"toolui.comparer.first_done" = "第一张图片 ✓";
+"toolui.comparer.second" = "第二张图片…";
+"toolui.comparer.second_done" = "第二张图片 ✓";
+"toolui.comparer.slider" = "滑块";
+"toolui.comparer.side_by_side" = "并排";
+"toolui.comparer.choose_two" = "请选择两张图片进行对比。";
+
+/* Sources/SwiftXApp/UtilityToolViews.swift */
+"toolui.window.index_folder" = "文件夹索引";
+"toolui.window.clipboard_viewer" = "剪贴板查看器";
+"toolui.window.inspect_window" = "窗口检查";
+"toolui.indexer.folder" = "文件夹";
+"toolui.indexer.no_folder" = "未选择文件夹";
+"toolui.indexer.choose_folder" = "选择要索引的文件夹";
+"toolui.indexer.format" = "格式";
+"toolui.indexer.format.text" = "文本";
+"toolui.indexer.format.html" = "HTML";
+"toolui.indexer.skip_hidden" = "跳过隐藏文件";
+"toolui.indexer.show_sizes" = "显示大小";
+"toolui.indexer.depth_unlimited" = "深度：不限";
+"toolui.indexer.depth" = "深度：%d";
+"toolui.indexer.failed_title" = "文件夹索引失败";
+"toolui.refresh" = "刷新";
+"toolui.clipboard.binary" = "%d 字节的二进制数据";
+"toolui.clipboard.select_format" = "选择一种剪贴板格式";
+"toolui.monitor.pattern.white" = "白";
+"toolui.monitor.pattern.black" = "黑";
+"toolui.monitor.pattern.red" = "红";
+"toolui.monitor.pattern.green" = "绿";
+"toolui.monitor.pattern.blue" = "蓝";
+"toolui.monitor.pattern.grayscale_gradient" = "灰度渐变";
+"toolui.monitor.pattern.color_gradient" = "彩色渐变";
+"toolui.monitor.hint" = "%@ — 按方向键或点击切换，按 Esc 退出";
+"toolui.inspect.window" = "窗口";
+"toolui.inspect.title" = "标题";
+"toolui.inspect.application" = "应用";
+"toolui.inspect.process_id" = "进程 ID";
+"toolui.inspect.window_id" = "窗口 ID";
+"toolui.inspect.position" = "位置";
+"toolui.inspect.size" = "大小";
+"toolui.inspect.layer" = "图层";
+"toolui.inspect.opacity" = "不透明度";
+"toolui.inspect.copy_info" = "拷贝信息";
+"toolui.inspect.copy_template" = "标题：%@\n应用：%@（pid %d）\n窗口 ID：%d\n边界：%d, %d, %d × %d\n图层：%d，不透明度：%d%%";
+
+/* Sources/SwiftXApp/VideoToolViews.swift */
+"toolui.window.video_converter" = "视频转换";
+"toolui.window.video_thumbnailer" = "视频缩略图";
+"toolui.video.video" = "视频";
+"toolui.video.codec" = "编码";
+"toolui.video.quality_crf" = "质量（CRF %d）";
+"toolui.video.crf_help" = "数值越小画质越好，文件越大";
+"toolui.video.bitrate" = "码率（kbps）";
+"toolui.video.custom_args" = "自定义 ffmpeg 参数（替代预设）";
+"toolui.video.ffmpeg_missing" = "未安装 ffmpeg，请在“设置 → 录制”中安装。";
+"toolui.video.convert" = "转换…";
+"toolui.video.converted_title" = "视频已转换";
+"toolui.video.convert_failed_title" = "视频转换失败";
+"toolui.video.thumbnails_count" = "缩略图数量：%d";
+"toolui.video.thumb_columns" = "列数：%d";
+"toolui.video.add_timestamps" = "添加时间戳";
+"toolui.video.thumbs_saved_title" = "视频缩略图已保存";
+"toolui.video.thumbs_failed_title" = "视频缩略图生成失败";
+
+/* Sources/SwiftXApp/ImageEffectsViews.swift */
+"effects.ui.window.title" = "图片效果";
+"effects.ui.window.beautifier" = "图片美化 — %@";
+"effects.ui.preset_n" = "预设 %d";
+"effects.ui.preset_name_placeholder" = "预设名称";
+"effects.ui.import" = "导入…";
+"effects.ui.export" = "导出…";
+"effects.ui.select_effect" = "选择一个效果来编辑其参数。";
+"effects.ui.preview" = "预览";
+"effects.ui.import_failed" = "导入失败";
+"effects.ui.export_failed" = "导出失败";
+"effects.ui.continue_without" = "不应用效果继续";
+"effects.ui.apply" = "应用";
+"effects.ui.dash.solid" = "实线";
+"effects.ui.dash.dash" = "虚线";
+"effects.ui.dash.dot" = "点线";
+"effects.ui.dash.dash_dot" = "点划线";
+"effects.ui.dash.dash_dot_dot" = "双点划线";
+"effects.ui.font.family" = "字体";
+"effects.ui.font.size" = "字号";
+"effects.ui.anchor.top" = "上";
+"effects.ui.anchor.bottom" = "下";
+"effects.ui.anchor.left" = "左";
+"effects.ui.anchor.right" = "右";
+"effects.ui.gradient.type" = "类型";
+"effects.ui.gradient.horizontal" = "水平";
+"effects.ui.gradient.vertical" = "垂直";
+"effects.ui.gradient.forward_diagonal" = "正斜向";
+"effects.ui.gradient.backward_diagonal" = "反斜向";
+"effects.ui.gradient.location" = "位置 %%";
+"effects.ui.gradient.add_stop" = "添加色标";
+"effects.ui.beautifier.layout" = "布局";
+"effects.ui.beautifier.margin" = "边距";
+"effects.ui.beautifier.padding" = "内边距";
+"effects.ui.beautifier.smart_padding" = "智能内边距";
+"effects.ui.beautifier.rounded_corner" = "圆角";
+"effects.ui.beautifier.shadow" = "阴影";
+"effects.ui.beautifier.radius" = "半径";
+"effects.ui.beautifier.opacity" = "不透明度";
+"effects.ui.beautifier.distance" = "距离";
+"effects.ui.beautifier.angle" = "角度";
+"effects.ui.beautifier.background" = "背景";
+"effects.ui.beautifier.type" = "类型";
+"effects.ui.beautifier.gradient" = "渐变";
+"effects.ui.beautifier.color" = "颜色";
+"effects.ui.beautifier.image" = "图片";
+"effects.ui.beautifier.transparent" = "透明";
+"effects.ui.beautifier.save" = "存储…";
+
+/* Sources/SwiftXApp/AIAnalysisView.swift */
+"toolui.ai.window_title" = "AI 图片分析";
+"toolui.ai.image_label" = "待分析的图片";
+"toolui.ai.prompt" = "提示词";
+"toolui.ai.analyzing" = "分析中…";
+"toolui.ai.analyze" = "分析";
+"toolui.ai.provider" = "服务商…";
+"toolui.ai.copy_response" = "拷贝回复";
+"toolui.ai.base_url" = "基础 URL";
+"toolui.ai.api_key" = "API 密钥";
+"toolui.ai.model" = "模型";
+
+/* Sources/SwiftXApp/LogViewer.swift */
+"log.window_title" = "SwiftX 日志";
+"log.loading" = "加载中…";
+"log.footer" = "本次会话的日志（子系统 %@）；存储由统一日志管理，无需手动清理。";
+"log.refresh" = "刷新";
+"log.empty" = "本次会话没有日志记录。";
+"log.read_failed" = "无法读取日志：%@";
+
+/* Sources/SwiftXApp/ScrollingCapture.swift */
+"capture.scrolling.window_title" = "滚动截屏";
+"capture.scrolling.seams_warning" = "部分画面未能完美对齐，结果可能存在接缝。";
+"capture.scrolling.stitch_failed" = "无法拼接任何画面。";
+"capture.scrolling.start_delay" = "开始延迟（毫秒）";
+"capture.scrolling.scroll_delay" = "滚动间隔（毫秒）";
+"capture.scrolling.scroll_amount" = "滚动量（行）";
+"capture.scrolling.scroll_to_top" = "截取前先滚动到顶部";
+"capture.scrolling.ignore_bottom_edge" = "自动忽略固定的底部边缘";
+"capture.scrolling.stop" = "停止";
+"capture.scrolling.frames" = "%d 帧";
+"capture.scrolling.select_start" = "选择区域并开始";
+
+/* Sources/SwiftXApp/AutoCapture.swift */
+"capture.auto.window_title" = "自动截图";
+"capture.auto.region" = "区域";
+"capture.auto.not_set" = "未设置";
+"capture.auto.select_region" = "选择区域…";
+"capture.auto.full_screen" = "全屏";
+"capture.auto.repeat_every" = "重复间隔（秒）";
+"capture.auto.wait_uploads" = "等待上传完成后再截图";
+"capture.auto.stop" = "停止";
+"capture.auto.start" = "开始";
+"capture.auto.status" = "剩余 %d 秒 • 已截取 %d 张";
+"capture.auto.captured" = "已截取 %d 张";
+
+/* Sources/SwiftXApp/RecordingHUD.swift */
+"recording.hud.countdown" = "%d 秒后开始录制…";
+"recording.hud.resume" = "继续";
+"recording.hud.pause" = "暂停";
+"recording.hud.stop_save" = "停止并保存";
+"recording.hud.abort_discard" = "放弃并丢弃";
+
+/* Sources/CaptureKit/RegionSelect.swift */
+"capture.region.shape.rectangle" = "矩形";
+"capture.region.shape.ellipse" = "椭圆";
+"capture.region.shape.freehand" = "自由绘制";
+"capture.region.hint.shape" = "⇥ 形状：%@";
+"capture.region.hint.magnifier_on" = "M 放大镜已开启";
+"capture.region.hint.magnifier_off" = "M 放大镜已关闭";
+"capture.region.hint.fixed_on" = "F 固定尺寸已开启（%d×%d）";
+"capture.region.hint.fixed_off" = "F 固定尺寸已关闭";
+"capture.region.hint.esc" = "esc 取消";
+
+/* Sources/SwiftXApp/Views.swift — Updates pane */
+"settings.updates.status" = "状态";
+"settings.updates.not_checked" = "尚未检查";
+"settings.updates.last_checked" = "上次检查：%@";
+"settings.updates.checking" = "检查中…";
+"settings.updates.up_to_date" = "已是最新版本（检查于 %@）";
+"settings.updates.version_available" = "可更新至版本 %@";
+"settings.updates.release_notes" = "发布说明";
+"settings.updates.downloading" = "正在下载并安装…";
+"settings.updates.installed_relaunch" = "版本 %@ 已安装，请重新启动以完成更新";
+"settings.updates.relaunch_now" = "立即重新启动";
+"settings.updates.check_automatically" = "自动检查";
+"settings.updates.managed_by_homebrew" = "由 Homebrew 管理";
+"settings.updates.copy_command" = "拷贝命令";
+"settings.updates.auto_install" = "自动下载并安装更新";
+"settings.updates.check_for_updates" = "检查更新";
+"settings.updates.install_update" = "安装更新";
+"settings.updates.open_release_page" = "打开发布页面";
+"settings.updates.skip_version" = "跳过此版本";
+/* UpdateCheckFrequency raw values (looked up dynamically; PascalCase keys on purpose) */
+"settings.updates.frequency.Off" = "关闭";
+"settings.updates.frequency.Daily" = "每天";
+"settings.updates.frequency.Weekly" = "每周";
+"settings.updates.frequency.Monthly" = "每月";
+
+/* Sources/SwiftXApp/UpdateManager.swift — update notifications and alerts */
+"update.notify.available_title" = "SwiftX %@ 已可用";
+"update.notify.available_body_brew" = "使用 %@ 更新";
+"update.notify.available_body" = "你当前是 %@。可以立即安装，或查看发布说明。";
+"update.notify.installed_title" = "SwiftX %@ 已安装";
+"update.notify.installed_body" = "请重新启动以完成更新。";
+"update.notify.failed_title" = "SwiftX 更新失败";
+"update.alert.no_version" = "此版本没有版本号，无法比较更新。";
+"update.alert.up_to_date_title" = "SwiftX 已是最新版本";
+"update.alert.up_to_date_body" = "版本 %@ 已是最新发布版本。";
+"update.alert.available_title" = "SwiftX %@ 已可用";
+"update.alert.you_have" = "你当前是 %@。";
+"update.alert.copy_brew_command" = "拷贝 brew 命令";
+"update.alert.brew_managed_suffix" = "此副本由 Homebrew 管理；请使用 %@ 更新。";
+"update.alert.install_update" = "安装更新";
+"update.alert.open_release_page" = "打开发布页面";
+"update.alert.view_release_page" = "查看发布页面";
+"update.alert.skip_version" = "跳过此版本";
+"update.alert.brew_title" = "使用 Homebrew 更新";
+"update.alert.brew_body" = "此副本的 SwiftX 由 Homebrew 管理。请运行以下命令更新：\n\n%@";
+"update.alert.copy_command" = "拷贝命令";
+"update.alert.installed_title" = "SwiftX %@ 已安装";
+"update.alert.installed_body" = "更新将在重新启动后生效。";
+"update.alert.relaunch_now" = "立即重新启动";
+"update.alert.later" = "稍后";
+"update.alert.install_failed_title" = "无法安装更新";
+"update.alert.install_failed_suffix" = "你可以改为从发布页面下载更新。";
+"update.alert.check_failed_title" = "检查更新失败";
+"update.alert.open_releases_page" = "打开发布列表页面";
+
+/* Sources/UpdateKit — update check/install errors */
+"update.error.http" = "GitHub 返回 HTTP %@：%@";
+"update.error.bad_version" = "发布标签“%@”不是有效的 SwiftX 版本号。";
+"update.error.no_dmg_asset" = "发布版 %@ 没有可下载的磁盘映像。";
+"update.error.not_app_bundle" = "SwiftX 不是从应用程序包运行的，无法自行更新。";
+"update.error.translocated" = "SwiftX 正从磁盘映像或隔离位置运行。请先将其移到“应用程序”文件夹。";
+"update.error.dev_signed" = "此版本未使用 Developer ID 签名，无法自行更新。";
+"update.error.not_writable" = "位置 %@ 不可写。";
+"update.error.download_failed" = "下载失败，HTTP %@。";
+"update.error.checksum_unavailable" = "该发布版未提供校验和，无法验证下载文件。";
+"update.error.checksum_mismatch" = "下载的磁盘映像未通过校验和验证。";
+"update.error.mount_failed" = "无法挂载磁盘映像：%@";
+"update.error.app_missing_in_dmg" = "磁盘映像中不包含 SwiftX.app。";
+"update.error.signature_invalid" = "下载的应用未通过代码签名验证：%@";
+"update.error.team_id_mismatch" = "下载的应用由 %@ 签名，而不是 %@。";
+"update.error.unknown_team" = "未知团队";
+"update.error.swap_failed" = "无法替换已安装的应用：%@";
