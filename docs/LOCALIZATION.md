@@ -13,6 +13,7 @@ needs **no code changes** — copy a file, translate the values, open a PR.
 | `it` | Italian | Machine-translated |
 | `ja` | Japanese | Machine-translated |
 | `pt` | Portuguese (European) | Machine-translated |
+| `zh-Hans` | Simplified Chinese | Machine-translated |
 | `es` | Spanish | Machine-translated |
 
 **The non-English tables above are machine-translated**, not reviewed
