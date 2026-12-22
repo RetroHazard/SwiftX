@@ -71,8 +71,8 @@ Keychain, with no SwiftX server in the path. Every other destination is unaffect
 - **Tools** — color/screen color picker, ruler, OCR (Vision), QR generate/decode/scan, hash
   checker, metadata viewer/stripper, image and video converters, background remover, image
   comparer, folder indexer, and AI-assisted image analysis (OpenAI-compatible providers)
-- **Localization** — English, French, German, Italian, Japanese, Portuguese and Spanish, with an
-  in-app language picker (Settings → General). The non-English tables are currently
+- **Localization** — English, French, German, Italian, Japanese, Portuguese, Simplified Chinese and
+  Spanish, with an in-app language picker (Settings → General). The non-English tables are currently
   machine-translated; corrections and native-speaker translations are welcome — see
   [`docs/LOCALIZATION.md`](docs/LOCALIZATION.md)
 
