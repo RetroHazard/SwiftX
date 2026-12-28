@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "oxlint"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^6.0.0",
@@ -24,9 +24,8 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.5.3",
+    "oxlint": "^1.100.0",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^7.1.2"
   }
 }

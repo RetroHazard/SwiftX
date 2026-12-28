@@ -71,7 +71,7 @@ and gates the heavy jobs:
 | --- | --- | --- |
 | `changes` | always | resolves the diff range and sets the `swift` / `site` / `version` flags |
 | `swift` | `Sources/`, `Tests/`, `Package.swift`, `Scripts/`, `Resources/` | `check-localizations.sh`, `swift build --build-tests`, `swift test`, bundle from debug products, assert the bundle |
-| `site` | `site/`, the shared build action | `.github/actions/build-site` with eslint on |
+| `site` | `site/`, the shared build action | `.github/actions/build-site` with oxlint on |
 | `version` | `VERSION`, cask, site version strings, `Scripts/version.sh` | `version.sh check` plus the hand-edit guard |
 | `release-build` | weekly schedule only | universal release build — covers the release-mode compile and macos-15 image drift |
 | `ci-ok` | always | **the single required status check**; passes on skipped jobs, fails on any failure |

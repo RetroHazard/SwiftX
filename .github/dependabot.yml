@@ -41,7 +41,6 @@ updates:
       next:
         patterns:
           - "next"
-          - "eslint-config-next"
           - "react"
           - "react-dom"
           - "@types/react"
