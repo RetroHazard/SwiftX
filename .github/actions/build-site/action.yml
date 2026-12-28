@@ -8,7 +8,7 @@ description: >-
 inputs:
   lint:
     description: >-
-      Also run eslint. Checks want this; the deploy does not — a lint
+      Also run oxlint. Checks want this; the deploy does not — a lint
       regression that reaches master must not block publishing a site that
       builds and exports correctly.
     required: false
@@ -34,7 +34,7 @@ runs:
       if: inputs.lint == 'true'
       shell: bash
       working-directory: site
-      run: npx eslint .
+      run: npm run lint
 
     - name: Build static export
       shell: bash

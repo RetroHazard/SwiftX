@@ -96,7 +96,7 @@ Two workflows cover it:
 
 Both run the same `.github/actions/build-site` composite action, so the export that deploys is
 verified by exactly the checks that gated the pull request. The only difference is that `ci.yml`
-also runs eslint — a lint regression must not block publishing a site that builds correctly.
+also runs oxlint — a lint regression must not block publishing a site that builds correctly.
 
 **Settings → Pages → Build and deployment → Source** must be **GitHub
 Actions**, not "Deploy from a branch". The site publishes from **`master`**;
